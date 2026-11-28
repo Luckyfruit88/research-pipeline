@@ -1,0 +1,200 @@
+{
+  "version": "0.1.6",
+  "recorded_at_utc": "2026-11-28T09:09:23.420830+00:00",
+  "base_commit": "2edad30b6632cec00b4a0a719d3466fa0c6e6557",
+  "python_version": "3.14.4",
+  "evaluation_method": "maintainer scenario review plus executed standard-library availability/replay examples; no blind agent evaluation",
+  "temporal_availability": {
+    "origin": 10,
+    "feature_snapshot": {
+      "A": {
+        "status": "available",
+        "value": 2,
+        "version": "initial"
+      },
+      "B": {
+        "status": "unavailable_by_origin",
+        "value": null,
+        "version": null
+      },
+      "C": {
+        "status": "available",
+        "value": 4,
+        "version": "initial"
+      },
+      "D": {
+        "status": "availability_unknown",
+        "value": null,
+        "version": null
+      }
+    },
+    "prefix_replay_unchanged": true,
+    "future_revision_mutation_unchanged": true,
+    "later_versions_become_available": true,
+    "eligible_training_labels": [
+      "T1"
+    ],
+    "lead_times": {
+      "apparent": 7,
+      "delivered": 2,
+      "actionable": 1
+    },
+    "signal_available_at_origin": false,
+    "future_outcome_available_for_scoring_at_15": true,
+    "future_outcome_available_at_origin": false,
+    "live_prediction_or_performance_verified": false
+  },
+  "runtime_sha256": {
+    "LICENSE": "0a2c55e8644ddc5c106467917946bcfdea06d1bf8a51ea7d883154dd72eb8d31",
+    "SKILL.md": "9d6d37fe5e6925207f7b7d8b136129a9c1ce4220fa987b7709687aa825468517",
+    "agents/openai.yaml": "4e2396e004f0dacb1fe5b3b03a76d976f4e9f2cf6ef1b375cf2026fe9d9734fa",
+    "references/design.md": "e689ea72990394d466b1ff43a781ec3b86bc3e39d716c8339a092985653eda43",
+    "references/evidence.md": "083d207d15d8170233b196d9a82181880056e6abc6328467efd2af0206ebe8e5",
+    "references/execution.md": "8d30a8753ef1a24b2ed97e5cf9199338e3a62bd1b70a8325a7f12a8b78d6f119",
+    "references/paper-code-discovery.md": "e60ec64c00bbf2c437455661223eb67781a268927c393e438505315ff479a3fb",
+    "references/state.md": "ed4dff9a2ead4335475deeb079c0dc922d090620b46a722682be8164d7740681",
+    "templates/stage-record.md": "4543869d7cc89a8a09fa81ee76f39ed20332def65ec8bafb54f9117048acbbd2"
+  },
+  "technical_sources": [
+    {
+      "url": "https://www.tradingview.com/pine-script-docs/concepts/repainting/",
+      "version": "Pine Script v6 documentation",
+      "retrieved_on": "2026-11-28",
+      "inspected_scope": "historical versus realtime behavior, plotting in the past, dataset revisions"
+    },
+    {
+      "url": "https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.TimeSeriesSplit.html",
+      "version": "1.9.1 documentation",
+      "retrieved_on": "2026-11-28",
+      "inspected_scope": "chronological split contract and sample-count gap; does not automatically account for delayed labels or availability timestamps"
+    }
+  ],
+  "upstream_review": [
+    {
+      "repo": "Galaxy-Dawn/claude-scholar",
+      "branch": "codex",
+      "head": "d4a85de8cb7dd83e1779792cc562a705fe424eee",
+      "date": "2026-11-27T03:30:29Z",
+      "subject": "Merge pull request #71 from Gavin-Meng/fix/codex-granola-source-id",
+      "archived": false,
+      "private": false,
+      "license": "MIT",
+      "default_branch": "main",
+      "changed": true,
+      "license_observed": "MIT",
+      "decision": "Inspected stable meeting-source identity reconciliation and rename handling; research-contract file has no new commits in the interval. Existing provenance guidance covers the applicable principle; no integration imported.",
+      "source_url": "https://github.com/Galaxy-Dawn/claude-scholar/commit/d4a85de8cb7dd83e1779792cc562a705fe424eee"
+    },
+    {
+      "repo": "Orchestra-Research/AI-Research-SKILLs",
+      "branch": "main",
+      "head": "773a52944ba4747a18bd4ae9ade53fff041adcbc",
+      "date": "2026-06-16T01:36:40Z",
+      "subject": "release: v1.7.2 \u2014 ship Qoder agent auto-detection to npm",
+      "archived": false,
+      "private": false,
+      "license": "MIT",
+      "default_branch": "main",
+      "changed": false,
+      "license_observed": "MIT",
+      "decision": "Reviewed branch unchanged; reuse previous assessment.",
+      "source_url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/commit/773a52944ba4747a18bd4ae9ade53fff041adcbc"
+    },
+    {
+      "repo": "Imbad0202/academic-research-skills",
+      "branch": "main",
+      "head": "ecb16f0d1cdb9e2659272a9bacee72cf2fab9bba",
+      "date": "2026-11-27T23:49:47Z",
+      "subject": "fix(pipeline): Stage 5 PDF fallback and CJK fonts follow the formatter (#1184 items 16-18) (#1206)",
+      "archived": false,
+      "private": false,
+      "license": "NOASSERTION",
+      "default_branch": "main",
+      "changed": true,
+      "license_observed": "CC BY-NC 4.0 (POSITIONING.md)",
+      "decision": "Inspected requested-format PDF fallback and installed CJK font guidance; pinned positioning remains CC BY-NC 4.0. Formatting-specific changes do not warrant research workflow requirements or copied implementation.",
+      "source_url": "https://github.com/Imbad0202/academic-research-skills/commit/ecb16f0d1cdb9e2659272a9bacee72cf2fab9bba"
+    },
+    {
+      "repo": "nextflow-io/agent-skills",
+      "branch": "master",
+      "head": "0c7690466a2bb040cd6c5eab338f15aea8080d53",
+      "date": "2026-10-29T20:21:08Z",
+      "subject": "Add archive notice to README (#18)",
+      "archived": true,
+      "private": false,
+      "license": "Apache-2.0",
+      "default_branch": "master",
+      "changed": false,
+      "license_observed": "Apache-2.0",
+      "decision": "Archived branch unchanged. Continue following the previously verified seqeralabs successor for engine-specific changes.",
+      "source_url": "https://github.com/nextflow-io/agent-skills/commit/0c7690466a2bb040cd6c5eab338f15aea8080d53"
+    },
+    {
+      "repo": "K-Dense-AI/scientific-agent-skills",
+      "branch": "main",
+      "head": "c21d13b3cc2894680229ba9959a53281acb9200e",
+      "date": "2026-11-23T09:18:26Z",
+      "subject": "chore: update security scan report [skip ci]",
+      "archived": false,
+      "private": false,
+      "license": "MIT",
+      "default_branch": "main",
+      "changed": true,
+      "license_observed": "MIT",
+      "decision": "No new statistical-analysis/SKILL.md commits in the interval; current head updates a security scan. Reuse the prior scoped statistical assessment.",
+      "source_url": "https://github.com/K-Dense-AI/scientific-agent-skills/commit/c21d13b3cc2894680229ba9959a53281acb9200e"
+    },
+    {
+      "repo": "wanshuiyin/Auto-claude-code-research-in-sleep",
+      "branch": "main",
+      "head": "0a6382cd10d4507d9b5ae60b6884fbd6a15c8ece",
+      "date": "2026-11-27T08:48:33Z",
+      "subject": "Merge pull request #512 from chuenchen309/fix/wiki-dedup-frontmatter",
+      "archived": false,
+      "private": false,
+      "license": "MIT",
+      "default_branch": "main",
+      "changed": true,
+      "license_observed": "MIT",
+      "decision": "Inspected paper deduplication by frontmatter identity rather than incidental citations in the body. Existing source identity rules cover the principle; this package has no wiki ingester.",
+      "source_url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/commit/0a6382cd10d4507d9b5ae60b6884fbd6a15c8ece"
+    },
+    {
+      "repo": "seqeralabs/nextflow-plugin",
+      "branch": "main",
+      "head": "d5700676b234f52cbc693466eb8d355783fc83fb",
+      "date": "2026-11-20T17:05:52Z",
+      "subject": "Merge pull request #20 from seqeralabs/claude/openai-plugins-deployment-zip-78eb75",
+      "archived": false,
+      "private": false,
+      "license": "Apache-2.0",
+      "default_branch": "main",
+      "changed": true,
+      "license_observed": "Apache-2.0 (LICENSE)",
+      "decision": "Inspected plugin submission metadata, review cases and importer changes. This standalone skill has no plugin-package dependency; no deployment tooling adopted.",
+      "source_url": "https://github.com/seqeralabs/nextflow-plugin/commit/d5700676b234f52cbc693466eb8d355783fc83fb"
+    }
+  ],
+  "installer_code_changed": false,
+  "new_runtime_dependencies": [],
+  "upstream_implementation_vendored": false,
+  "software_checks": {
+    "package": {
+      "status": "PASS",
+      "exit_code": 0
+    },
+    "installer": {
+      "status": "PASS",
+      "exit_code": 0,
+      "test_count": 23
+    },
+    "skill_validator": {
+      "status": "PASS",
+      "message": "Skill is valid!"
+    },
+    "whitespace": {
+      "status": "PASS"
+    }
+  }
+}

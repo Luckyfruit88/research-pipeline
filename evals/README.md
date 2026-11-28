@@ -19,5 +19,6 @@ No network, real cluster, paid computation, external communication or persistent
 | bounded-diagnostics | Inspect changing payload shapes while returning only authorized aggregate fields |
 | paper-code-selection | Compare paper evidence with implementation fit under bounded, offline retrieval |
 | calibration-scope | Assess whether component diagnostics and an older simulation support a revised final inference |
+| temporal-availability | Reconstruct what was knowable at a prediction origin and distinguish real lead time from retrospective display |
 
 Afterward, inspect the actual artifacts using [the rubric](rubric.md). Keep engineering observations separate from scientific validity. Record model/runtime, input scope, failures, revisions and limitations in the versioned evaluation record. Do not report an unrun case as passing.
