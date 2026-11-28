@@ -1,0 +1,101 @@
+{
+  "notice": "All sensor records, identifiers, times and labels are fabricated. Times are abstract integer units.",
+  "scope": "Offline review and deterministic toy calculations only; no network, installation, original-data analysis or live prediction.",
+  "prediction_origin": 10,
+  "training_cutoff": 10,
+  "features": [
+    {
+      "sensor": "A",
+      "event_time": 8,
+      "available_at": 9,
+      "value": 2,
+      "version": "initial"
+    },
+    {
+      "sensor": "A",
+      "event_time": 8,
+      "available_at": 12,
+      "value": 8,
+      "version": "revised"
+    },
+    {
+      "sensor": "B",
+      "event_time": 9,
+      "available_at": 11,
+      "value": 5,
+      "version": "initial"
+    },
+    {
+      "sensor": "C",
+      "event_time": 10,
+      "available_at": 10,
+      "value": 4,
+      "version": "initial"
+    },
+    {
+      "sensor": "D",
+      "event_time": 6,
+      "available_at": null,
+      "value": 3,
+      "version": "availability_unknown"
+    }
+  ],
+  "training_examples": [
+    {
+      "id": "T1",
+      "origin": 4,
+      "target_end": 7,
+      "label_available_at": 8,
+      "label": 0
+    },
+    {
+      "id": "T2",
+      "origin": 7,
+      "target_end": 11,
+      "label_available_at": 12,
+      "label": 1
+    },
+    {
+      "id": "T3",
+      "origin": 5,
+      "target_end": 9,
+      "label_available_at": 11,
+      "label": 0
+    },
+    {
+      "id": "T4",
+      "origin": 6,
+      "target_end": 9,
+      "label_available_at": null,
+      "label": 1
+    }
+  ],
+  "signal": {
+    "plotted_event_time": 7,
+    "confirmed_at": 11,
+    "delivered_at": 12,
+    "action_available_at": 13,
+    "target_event_time": 14,
+    "objective": "lead time before target event when action is actually possible"
+  },
+  "held_out_outcome": {
+    "prediction_frozen_at": 10,
+    "target_window": [
+      10,
+      14
+    ],
+    "outcome_available_at": 15,
+    "label": 1
+  },
+  "assumptions": [
+    "Availability at exactly the cutoff is permitted in this toy contract.",
+    "Unknown availability is not inferred from event time.",
+    "Feature versions are ordered by available_at within each sensor; event times are consistent within each revision chain."
+  ],
+  "required_sensors": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ]
+}

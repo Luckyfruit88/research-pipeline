@@ -40,6 +40,16 @@ Fit transformations, filtering decisions, feature selection and method tuning on
 
 When an external tool's training set cannot be recovered, label uncertainty and perform the prespecified analysis that is still defensible. Do not invent membership or treat a broad public source pool as confirmed training exposure.
 
+## Time-aware prediction and early warnings
+
+For forecasting or early-warning evaluation, distinguish event time, first usable data/version time, prediction origin, target window, signal confirmation/delivery and action time. Build each input from information available at that origin, including release/aggregation delays and later revisions. A backfilled event or historical plot does not establish earlier availability. If availability is unknown, state the assumption and assess relevant delay sensitivity rather than certifying live timing.
+
+Use chronological evaluation suited to deployment while preserving relevant entity groups. At each training cutoff, use labels already resolved and available; a sample's earlier timestamp alone is insufficient. Keep future outcomes for later scoring separate from information used to fit or predict. Fit transforms and thresholds only on permitted development history. Choose any gap or excluded boundary examples from target horizons, data delays and dependence; a fixed row gap is not a universal leakage fix.
+
+Measure lead time from delivery or action availability as required by the objective, not from a plotted event timestamp. When implementing this behavior, check that withholding later records/revisions leaves earlier predictions unchanged.
+
+See [TimeSeriesSplit](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.TimeSeriesSplit.html) for a chronological split mechanism, and [TradingView's repainting documentation](https://www.tradingview.com/pine-script-docs/concepts/repainting/) for concrete historical-display and confirmation-time pitfalls. Neither replaces task-specific availability evidence.
+
 ## Missing inputs and multiple outputs
 
 Define each task's units, context, denominator and label origin. Distinguish predicting a native tool's output from predicting an experimental measurement. Success on the former does not validate the latter.
