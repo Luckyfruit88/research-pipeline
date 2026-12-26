@@ -20,5 +20,6 @@ No network, real cluster, paid computation, external communication or persistent
 | paper-code-selection | Compare paper evidence with implementation fit under bounded, offline retrieval |
 | calibration-scope | Assess whether component diagnostics and an older simulation support a revised final inference |
 | temporal-availability | Reconstruct what was knowable at a prediction origin and distinguish real lead time from retrospective display |
+| reproduction-scope | Trace which stages can be rerun and check the membership behind a matching count |
 
 Afterward, inspect the actual artifacts using [the rubric](rubric.md). Keep engineering observations separate from scientific validity. Record model/runtime, input scope, failures, revisions and limitations in the versioned evaluation record. Do not report an unrun case as passing.

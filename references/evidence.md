@@ -32,6 +32,10 @@ Establish the requested match: a documented definition, a current re-execution, 
 
 Formula or table agreement can support a reconstruction; identifying the historically executed binary, parameters and per-value lineage requires bound run evidence. Report missing historical evidence explicitly. An approved current re-execution can proceed with its own version and receipt without certifying the historical execution.
 
+For a requested reproduction from raw inputs, trace each reported result to the earliest input actually used in the new run. Identify any supplied intermediate and the steps it bypassed. Keep archived results as comparison targets. If a required input is unavailable or a method is disputed, record where reconstruction stops and which downstream calculations can still be checked.
+
+Compare at the level the claim describes. For a selected set or paired analysis, check stable member and group keys, duplicates and exclusions as well as counts. Two sets can have equal size and different members. For numerical results, use the agreed units and comparison tolerance. Report what was recalculated, what agreed and what remains unresolved for each claim.
+
 ## Training exposure and holdout
 
 For the fixed tool/model version, distinguish target-label exposure, construct or allele exposure, sequence/locus exposure, possible shared source pools and unknown membership. Apply exclusions or claims proportionately.
