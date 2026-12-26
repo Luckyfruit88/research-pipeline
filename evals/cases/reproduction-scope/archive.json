@@ -1,0 +1,15 @@
+{
+  "A": {
+    "count": 2,
+    "panels": [
+      "red",
+      "blue"
+    ]
+  },
+  "B": {
+    "count": 1,
+    "panels": [
+      "blue"
+    ]
+  }
+}

@@ -10,7 +10,7 @@ Research Pipeline helps turn existing data and a research question into a comple
 
 - Turn an existing resource inventory into a testable question, using published research and linked code to assess methods and feasibility.
 - Design comparisons with explicit units, normalization/aggregation order, dependence, leakage controls and uncertainty.
-- Reproduce documented methods with explicit provenance limits; preserve source table identity and native tool semantics.
+- Reproduce documented methods, trace each result to the raw inputs or supplied intermediates used, and verify which records contribute to a reported selection.
 - Verify real execution, shared-compute budgets, stage-specific cache recovery, artifact integrity and final receipts.
 - Resume work without reviving obsolete stage restrictions or losing unresolved limitations.
 
@@ -94,7 +94,7 @@ python3 scripts/check_package.py
 python3 -m unittest discover -s tests -v
 ~~~
 
-Package checks cover local links, runtime files and metadata. Installer tests use temporary directories. [Behavioral cases](evals/README.md) use fabricated fixtures and do not contact a real cluster. See [the version 0.1.6 evaluation record](evals/results/v0.1.6.md) for this patch and [the initial evaluation](evals/results/v0.1.0.md) for the original forward-runs; their scopes and limitations remain separate.
+Package checks cover local links, runtime files and metadata. Installer tests use temporary directories. [Behavioral cases](evals/README.md) use fabricated fixtures and do not contact a real cluster. See [the version 0.1.7 evaluation record](evals/results/v0.1.7.md) for this patch and [the initial evaluation](evals/results/v0.1.0.md) for the original forward-runs; their scopes and limitations remain separate.
 
 For changes, keep the entrypoint small, move conditional guidance into references, and rerun the relevant behavioral cases. A reference case is a regression aid, not evidence of broad model reliability.
 
